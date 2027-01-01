@@ -57,6 +57,7 @@ Suggestions and contributions are always welcome! Make sure to read the [contrib
 
 ## Supported Packages
 
+- [AlephMapper](https://www.nuget.org/packages/AlephMapper/) - Source generator that turns mappings written as ordinary C# methods into projection expressions for EF Core queries, with nested mappings and helper methods inlined.
 - [Aspire.Microsoft.EntityFrameworkCore.SqlServer](https://www.nuget.org/packages/Aspire.Microsoft.EntityFrameworkCore.SqlServer/) - Registers EntityFrameworkCore DbContext service for connecting Azure SQL, MS SQL server database. Enables connection pooling, retries, health check, logging and telemetry.
 - [Audit.EntityFramework.Core](https://www.nuget.org/packages/Audit.EntityFramework.Core) - Automatically generates audit logs for Entity Framework operations, supporting both Entity Framework and Entity Framework Core.
 - [Bricelam.EntityFrameworkCore.Pluralizer](https://www.nuget.org/packages/Bricelam.EntityFrameworkCore.Pluralizer/) - Adds design-time pluralization to EF Core.
